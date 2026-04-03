@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+data/
+checkpoints/
+image.png
+image copy.png
