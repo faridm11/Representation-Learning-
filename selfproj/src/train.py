@@ -9,10 +9,10 @@ import torch
 from torch import optim
 from tqdm.auto import tqdm
 
-from data_handling.losses import SemiHardTripletLoss
-from data_handling.metadata import build_oxford_pet_splits
-from data_handling.model import EfficientNetEmbeddingModel
-from data_handling.train_utils import (
+from .losses import SemiHardTripletLoss
+from .metadata import build_oxford_pet_splits
+from .model import EfficientNetEmbeddingModel
+from .train_utils import (
     TrainConfig,
     build_dataloaders,
     collect_embeddings,

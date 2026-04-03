@@ -20,9 +20,9 @@ The goal is to map images from the same breed close together in embedding space,
 
 Implementation files:
 
-- `data_handling/model.py`
-- `data_handling/metadata.py`
-- `data_handling/dataset.py`
+- `src/model.py`
+- `src/metadata.py`
+- `src/dataset.py`
 
 ## Loss Function and Mining
 
@@ -42,18 +42,18 @@ Current settings:
 
 Implementation file:
 
-- `data_handling/losses.py`
+- `src/losses.py`
 
 ## Training and Evaluation
 
 You can train either from:
 
 1. Notebook: `test.ipynb`
-2. Script: `python -m data_handling.train`
+2. Script: `python -m src.train`
 
 Utility file:
 
-- `data_handling/train_utils.py`
+- `src/train_utils.py`
 
 ### Final Test Results
 
@@ -76,7 +76,7 @@ Example output (query image, top-5 closest, and far examples):
 From project root:
 
 ```bash
-/home/farid/miniconda3/envs/controlnet/bin/python -m data_handling.train --epochs 10 --batch-size 32
+/home/farid/miniconda3/envs/controlnet/bin/python -m src.train --epochs 10 --batch-size 32
 ```
 
 ## Notes
